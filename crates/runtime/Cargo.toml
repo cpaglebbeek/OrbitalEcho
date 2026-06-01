@@ -1,0 +1,15 @@
+[package]
+name = "orbital-echo-runtime"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "OrbitalEcho native game-runtime (SDL2 + cpal)"
+
+[[bin]]
+name = "orbital-echo"
+path = "src/main.rs"
+
+[dependencies]
+orbital-echo-core = { path = "../core" }

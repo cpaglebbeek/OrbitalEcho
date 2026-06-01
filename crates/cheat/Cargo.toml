@@ -1,0 +1,15 @@
+[package]
+name = "orbital-echo-cheat"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "OrbitalEcho cheat-engine — runtime state-manipulation via stable handles (P-OE-04)"
+
+[lib]
+name = "orbital_echo_cheat"
+path = "src/lib.rs"
+
+[dependencies]
+orbital-echo-core = { path = "../core" }

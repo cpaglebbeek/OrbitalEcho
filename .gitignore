@@ -1,0 +1,28 @@
+# Build artefacts
+target/
+**/*.rs.bk
+Cargo.lock.bak
+
+# ROMs — NEVER commit Konami-IP-bearing files
+*.rom
+*.ROM
+*.mx1
+*.mx2
+*.cas
+*.dsk
+roms/*
+!roms/.gitkeep
+!roms/README.md
+
+# Editor + IDE
+.DS_Store
+*.swp
+*.bak
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+
+# Personal local notes
+roms/README.local.md
+*.local.md

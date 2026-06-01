@@ -1,0 +1,12 @@
+[package]
+name = "orbital-echo-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "OrbitalEcho engine core — game-loop, state-machines, no GUI/IO"
+
+[lib]
+name = "orbital_echo_core"
+path = "src/lib.rs"
